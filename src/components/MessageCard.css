@@ -1,0 +1,26 @@
+/* Add styles for the MessageCard component */
+.message-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.message-card p {
+  margin: 0;
+}
+
+.message-card small {
+  color: #888;
+}
+
+.message-card button {
+  background-color: transparent;
+  border: none;
+  color: red;
+  cursor: pointer;
+  font-size: 16px;
+}
